@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Prompt:wght@300;400;500;700&display=swap');
+
+html {
+  font-family: 'Inter', 'Prompt', sans-serif;
+  font-size: 20px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Prompt', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 20px;
+}
+
+:root {
+  --bs-body-font-family: 'Inter', 'Prompt', sans-serif;
+}
